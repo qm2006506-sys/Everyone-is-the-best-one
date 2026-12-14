@@ -1,4 +1,4 @@
 interface:
   display_name: "职得一夸"
-  short_description: "发来简历，听一句懂行的夸奖。也可以带上意向岗位或作品集。"
-  default_prompt: "请用 $career-praise 看看我的材料，夸一件我自己可能没当回事、在工作里却很有用的事。"
+  short_description: "无论你做了什么，都能用求职话术有理有据地把你夸上天，顺手给你做份职业规划。"
+  default_prompt: "请用 $career-praise 把我这件事往天上夸，来点一本正经的求职话术，再给我一条有意思、真能试的职业路线。"
